@@ -7,7 +7,7 @@ https://segmentfault.com/a/1190000015133974
 -  vue github  
     -   https://github.com/vuejs/
 -  vue cli 
-    -   https://cli.vuejs.org/
+    -   https://cli.vuejs.org/zh/
 -  vue-devtools
     -  https://github.com/vuejs/vue-devtools
 - router
