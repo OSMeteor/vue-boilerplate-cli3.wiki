@@ -2,7 +2,11 @@ Welcome to the vue-boilerplate-cli3 wiki!
 
 https://segmentfault.com/a/1190000015133974
 ### vue  
+-  vue 
+     - https://cn.vuejs.org/index.html
 - router
      -  https://router.vuejs.org/zh/guide/essentials/dynamic-matching.html#%E5%93%8D%E5%BA%94%E8%B7%AF%E7%94%B1%E5%8F%82%E6%95%B0%E7%9A%84%E5%8F%98%E5%8C%96
+-  vuex 
+     -  https://vuex.vuejs.org/zh/
 -  iviewui
      -    https://www.iviewui.com/docs/guide/install
