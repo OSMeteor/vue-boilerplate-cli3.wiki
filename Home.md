@@ -25,4 +25,6 @@ https://segmentfault.com/a/1190000015133974
      -   http://es6.ruanyifeng.com/
 -   github 入门
      -   https://download.csdn.net/download/hagle_wang/10050672
+-   Git Flow工作流程
+     -  https://www.jianshu.com/p/9a76e9aa9534
         
