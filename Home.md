@@ -16,3 +16,6 @@ https://segmentfault.com/a/1190000015133974
      -  https://vuex.vuejs.org/zh/
 -  iviewui
      -    https://www.iviewui.com/docs/guide/install
+- vscode  插件
+     -   Vetur  https://marketplace.visualstudio.com/items?itemName=octref.vetur
+        
