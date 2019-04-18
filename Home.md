@@ -21,4 +21,6 @@ https://segmentfault.com/a/1190000015133974
      -   Vetur  https://marketplace.visualstudio.com/items?itemName=octref.vetur
 - less  
      -   http://lesscss.cn/
+-  es6  语法
+     -   http://es6.ruanyifeng.com/
         
